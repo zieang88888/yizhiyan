@@ -13,7 +13,7 @@
 | 设备 | 体验版 | 怎么打开 |
 | --- | --- | --- |
 | 手机端（Android 10 及以上） | [Yizhiyan-Android-v1.0.apk](https://github.com/zieang88888/yizhiyan/releases/download/v1.0/Yizhiyan-Android-v1.0.apk) | 下载后在手机上安装，点图标打开。需较新系统 WebView，使用测试签名。 |
-| 电脑端（Windows 10 / 11 x64） | [Yizhiyan-Windows-x64-v1.0.exe](https://github.com/zieang88888/yizhiyan/releases/download/v1.0/Yizhiyan-Windows-x64-v1.0.exe) | 下载单文件 EXE，双击运行。需 .NET Framework 和 WebView2 运行时，未做商业签名。 |
+| 电脑端（Windows 10 / 11 x64） | [Yizhiyan-Windows-x64-v1.0.exe](https://github.com/zieang88888/yizhiyan/releases/download/v1.0/Yizhiyan-Windows-x64-v1.0.exe) | 下载单文件 EXE，双击运行。需 .NET Framework 4.6.2 或更高版本及 WebView2 运行时，未做商业签名。 |
 
 ### 两个人怎么用
 
